@@ -1,0 +1,81 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net472</TargetFramework>
+        <LangVersion>latest</LangVersion>
+        <Nullable>enable</Nullable>
+        <AssemblyName>AyeSaw</AssemblyName>
+        <RootNamespace>AyeSaw</RootNamespace>
+        <GameDir>$(HOME)/.steam/steam/steamapps/common/Human Host</GameDir>
+        <ManagedDir>$(GameDir)/Human Host_Data/Managed</ManagedDir>
+        <BepInExDir>$(GameDir)/BepInEx</BepInExDir>
+        <Authors>Farley</Authors>
+        <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    </PropertyGroup>
+    <ItemGroup>
+        <Reference Include="BepInEx" HintPath="$(BepInExDir)/core/BepInEx.dll" Private="false" />
+        <Reference Include="0Harmony" HintPath="$(BepInExDir)/core/0Harmony.dll" Private="false" />
+        <Reference Include="UnityEngine" HintPath="$(ManagedDir)/UnityEngine.dll" Private="false" />
+        <Reference Include="UnityEngine.CoreModule" HintPath="$(ManagedDir)/UnityEngine.CoreModule.dll" Private="false" />
+        <Reference Include="UnityEngine.PhysicsModule" HintPath="$(ManagedDir)/UnityEngine.PhysicsModule.dll" Private="false" />
+        <Reference Include="UnityEngine.AudioModule" HintPath="$(ManagedDir)/UnityEngine.AudioModule.dll" Private="false" />
+        <Reference Include="UnityEngine.AnimationModule" HintPath="$(ManagedDir)/UnityEngine.AnimationModule.dll" Private="false" />
+        <Reference Include="UnityEngine.TerrainModule" HintPath="$(ManagedDir)/UnityEngine.TerrainModule.dll" Private="false" />
+        <Reference Include="UnityEngine.TerrainPhysicsModule" HintPath="$(ManagedDir)/UnityEngine.TerrainPhysicsModule.dll" Private="false" />
+        <Reference Include="UnityEngine.ParticleSystemModule" HintPath="$(ManagedDir)/UnityEngine.ParticleSystemModule.dll" Private="false" />
+        <Reference Include="UnityEngine.UIModule" HintPath="$(ManagedDir)/UnityEngine.UIModule.dll" Private="false" />
+        <Reference Include="UnityEngine.UI" HintPath="$(ManagedDir)/UnityEngine.UI.dll" Private="false" />
+        <Reference Include="UnityEngine.UIElementsModule" HintPath="$(ManagedDir)/UnityEngine.UIElementsModule.dll" Private="false" />
+        <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(ManagedDir)/UnityEngine.TextRenderingModule.dll" Private="false" />
+        <Reference Include="UnityEngine.InputLegacyModule" HintPath="$(ManagedDir)/UnityEngine.InputLegacyModule.dll" Private="false" />
+        <Reference Include="Unity.RenderPipelines.Core.Runtime" HintPath="$(ManagedDir)/Unity.RenderPipelines.Core.Runtime.dll" Private="false" />
+        <Reference Include="Unity.RenderPipelines.HighDefinition.Runtime" HintPath="$(ManagedDir)/Unity.RenderPipelines.HighDefinition.Runtime.dll" Private="false" />
+        <Reference Include="Unity.Addressables" HintPath="$(ManagedDir)/Unity.Addressables.dll" Private="false" />
+        <Reference Include="Unity.ResourceManager" HintPath="$(ManagedDir)/Unity.ResourceManager.dll" Private="false" />
+        <Reference Include="UIResource" HintPath="$(ManagedDir)/UIResource.dll" Private="false" />
+        <Reference Include="Trap" HintPath="$(ManagedDir)/Trap.dll" Private="false" />
+        <Reference Include="MyEditor" HintPath="$(ManagedDir)/MyEditor.dll" Private="false" />
+        <Reference Include="Mgr_Hub" HintPath="$(ManagedDir)/Mgr_Hub.dll" Private="false" />
+        <Reference Include="Creature" HintPath="$(ManagedDir)/Creature.dll" Private="false" />
+        <Reference Include="Build_System" HintPath="$(ManagedDir)/Build_System.dll" Private="false" />
+        <Reference Include="Terrain" HintPath="$(ManagedDir)/Terrain.dll" Private="false" />
+        <Reference Include="TerrainStitcher" HintPath="$(ManagedDir)/TerrainStitcher.dll" Private="false" />
+        <Reference Include="Digger.Core" HintPath="$(ManagedDir)/Digger.Core.dll" Private="false" />
+        <Reference Include="Digger.Runtime" HintPath="$(ManagedDir)/Digger.Runtime.dll" Private="false" />
+        <Reference Include="Global_Funcs" HintPath="$(ManagedDir)/Global_Funcs.dll" Private="false" />
+        <Reference Include="Notifications" HintPath="$(ManagedDir)/Notifications.dll" Private="false" />
+        <Reference Include="Optimize" HintPath="$(ManagedDir)/Optimize.dll" Private="false" />
+        <Reference Include="My_Pool" HintPath="$(ManagedDir)/My_Pool.dll" Private="false" />
+        <Reference Include="SaveData" HintPath="$(ManagedDir)/SaveData.dll" Private="false" />
+        <Reference Include="G_Save" HintPath="$(ManagedDir)/G_Save.dll" Private="false" />
+        <Reference Include="GameSettings" HintPath="$(ManagedDir)/GameSettings.dll" Private="false" />
+        <Reference Include="Language" HintPath="$(ManagedDir)/Language.dll" Private="false" />
+        <Reference Include="Visual" HintPath="$(ManagedDir)/Visual.dll" Private="false" />
+        <Reference Include="Drawing" HintPath="$(ManagedDir)/Drawing.dll" Private="false" />
+        <Reference Include="Camera" HintPath="$(ManagedDir)/Camera.dll" Private="false" />
+        <Reference Include="Sound_FX" HintPath="$(ManagedDir)/Sound_FX.dll" Private="false" />
+        <Reference Include="Player" HintPath="$(ManagedDir)/Player.dll" Private="false" />
+        <Reference Include="Player_HotKeys" HintPath="$(ManagedDir)/Player_HotKeys.dll" Private="false" />
+        <Reference Include="Lean" HintPath="$(ManagedDir)/Lean.dll" Private="false" />
+        <Reference Include="Circular_Bar" HintPath="$(ManagedDir)/Circular_Bar.dll" Private="false" />
+        <Reference Include="SteamManager" HintPath="$(ManagedDir)/SteamManager.dll" Private="false" />
+        <Reference Include="Car" HintPath="$(ManagedDir)/Car.dll" Private="false" />
+        <Reference Include="AI" HintPath="$(ManagedDir)/AI.dll" Private="false" />
+        <Reference Include="UI" HintPath="$(ManagedDir)/UI.dll" Private="false" />
+        <Reference Include="Use_F" HintPath="$(ManagedDir)/Use_F.dll" Private="false" />
+        <Reference Include="BloodFunc.dll" HintPath="$(ManagedDir)/BloodFunc.dll" Private="false" />
+        <Reference Include="Item_Info" HintPath="$(ManagedDir)/Item_Info.dll" Private="false" />
+        <Reference Include="Hand_Tools" HintPath="$(ManagedDir)/Hand_Tools.dll" Private="false" />
+        <Reference Include="Enviro3.Runtime" HintPath="$(ManagedDir)/Enviro3.Runtime.dll" Private="false" />
+        <Reference Include="Weather" HintPath="$(ManagedDir)/Weather.dll" Private="false" />
+        <Reference Include="Bicycle" HintPath="$(ManagedDir)/Bicycle.dll" Private="false" />
+        <Reference Include="Equipment" HintPath="$(ManagedDir)/Equipment.dll" Private="false" />
+        <Reference Include="Fast_Light" HintPath="$(ManagedDir)/Fast_Light.dll" Private="false" />
+        <Reference Include="Merchant" HintPath="$(ManagedDir)/Merchant.dll" Private="false" />
+        <Compile Include="src\Plugin.cs" />
+        <Compile Include="src\Saw.cs" />
+        <Compile Include="src\SawCollision.cs" />
+        <Compile Include="src\RoboWatcher.cs" />
+        <Compile Include="src\RequisiteInspector.cs" />
+        <PackageReference Include="System.Runtime" Version="4.3.1" />
+    </ItemGroup>
+</Project>

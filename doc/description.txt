@@ -1,0 +1,88 @@
+[h1]Aye Saw[/h1]
+[i]Do you even saw bro?[/i] [quote=Farley][b]AYE SAW![/b][/quote]
+[b]MOAR FUN! MOAR WOOD! AND MOAR![/b]
+Clear-cut forests in wildly demented lumberjack frenzy. Such cut. So wood. [b]WOW![/b]
+
+[hr][/hr]
+
+[h1]How It Work[/h1]
+ - Attach any regular Rotating Circular Saw Trap to vehicle.
+ - Does NOT work if saw is attached to a block that is attached to a rotor.
+
+[hr][/hr]
+
+[h1]Core Mechanism[/h1]
+ - Drive vehicle
+ - Saw touch wood
+ - Saw cut wood
+ - Profit
+
+[hr][/hr]
+
+[h1]Features[/h1]
+ - Animates blade when saw touches trees, stones, vehicles, loot crates, ruins, buildings and MOAR
+ - Particle wood chip effect chucking wood from saw teeth
+ - Particle metal effect chucking sparks from saw teeth
+ - Particle stone effect chucking rocks from saw teeth
+ - Sound effects play using existing saw sounds
+ - One-hit destroy trees and aforementioned objects
+ - Self repairing saws on cut and on drivers seat entry
+ - Multiple vehicles with multiple saws are supported
+ - Damage to Zombies from saw greatly increased likely one-hit kill
+ - Show or hide Mod Message Box by pressing ALT and M keys together
+ - During the world loading screen the Mod Message Box will appear for 20 seconds then auto-hide
+
+[hr][/hr]
+
+[h1]Frequently Asked Question[/h1]
+ 1. I can haz wood-burger? No.
+ 2. You live in van by river? Yes.
+ 3. You even mod bro? Kinda, sometimes maybe.
+
+[hr][/hr]
+
+[h1]Disclaimer[/h1]
+This is a minimum viable product (MVP).
+Intent is be fun with some utility value.
+This is my first mod learning experience.
+This is to guage Human Host Community demand on topic.
+Great care is taken to not disrupt game play if mod has issues.
+This is not a polished production.
+Long term support is contingent on Human Host Community demand and support.
+Mod will gracefully self-disable on every start-up until issues resolved.
+AI is used to generate some concept art which I modify using an image editor to my liking.
+All code is hand writen by me as I have over a decade of professional programming experience although not in the gaming industry.
+
+[hr][/hr]
+
+[h1]Known Issues[/h1]
+ 1. Falling tree might destroy saw. Hit tree and pull away saw to prevent!
+ 2. Infrequent collision detection fails. In this case, simply hit again. If that doesn't work, hit another tree and then repeat. In worst case, restart Human Host.
+ 3. Rare invincible tree. This rarely occurs when using any hand tool such as axe without any mods as well.
+ 4. Saw cuts more than wood such as vehicles, boulders, loot crates, ruins, debris, props and buildings. Take care with what you saw.
+ 5. Spark partcles show when cutting fallen swamp trees or desert cactus.
+ 6. Strange shadows from saw blade.
+ 7. Mod Message Box does not support resolution below 1280 by 720.
+
+[hr][/hr]
+
+[h1]Future Feature Possibilities[/h1]
+All in context of saw attached to vehicle.
+These may be added contingent on the community demand and support.
+ - Damage Decal on tree
+ - Settings UI
+ - Settings save
+ - Wood hit sounds from tree
+ - Saw arm swing blade horizontal left-right automatic
+ - Saw arm swing blade horizontal left-right on-demand
+ - Zombie gore particles as skin, muscle, organ, intestine and bone
+ - Zombie severed head fling
+ - Zombie severed arm fling
+ - Zombie severed leg fling
+ - Zombie severed body fling
+ - Saw consume power
+
+[hr][/hr]
+
+[h1]Reporting Bugs[/h1]
+The following link is to my personal GitHub source control [url=https://github.com/webdevel/aye-saw]webdevel/aye-saw[/url]
